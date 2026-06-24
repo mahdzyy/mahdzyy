@@ -31,7 +31,7 @@ I enjoy turning complex requirements into clean, maintainable code and shipping 
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=doudaoud&show_icons=true&theme=github_dark&hide_border=true&bg_color=0f0f0f&title_color=e63946&icon_color=e63946" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mahdzyy&show_icons=true&theme=github_dark&hide_border=true&bg_color=0f0f0f&title_color=e63946&icon_color=e63946" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=doudaoud&layout=compact&theme=github_dark&hide_border=true&bg_color=0f0f0f&title_color=e63946" width="48%" />
 </p>
 
